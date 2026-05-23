@@ -38,24 +38,24 @@ An intelligent AI-powered learning assistant that provides personalized educatio
 User Query
     ↓
 ┌─────────────────────────────────────┐
-│  FastAPI REST API (Port 8000)      │
+│  FastAPI REST API (Port 8000)       │
 └─────────────┬───────────────────────┘
               ↓
     ┌─────────────────┐
     │  Redis Cache    │ ← Semantic Similarity (85%)
-    │  (if hit) ⚡    │
+    │  (if hit) ⚡     │
     └────────┬────────┘
              ↓ (if miss)
 ┌────────────────────────────────────────┐
 │     LangGraph Orchestrator             │
 │  ┌──────────────────────────────────┐  │
 │  │  1. Intent Classifier            │  │
-│  │     ↓                             │  │
+│  │     ↓                            │  │
 │  │  2. Agent Router                 │  │
 │  │     ├─→ YouTube Agent            │  │
 │  │     ├─→ Resource Agent           │  │
 │  │     └─→ Curriculum Agent         │  │
-│  │     ↓                             │  │
+│  │     ↓                            │  │
 │  │  3. Response Formatter           │  │
 │  └──────────────────────────────────┘  │
 └────────────────────────────────────────┘
