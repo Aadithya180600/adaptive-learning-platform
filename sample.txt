@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "intent": {
+    "topic": "Python",
+    "time_available": "limited",
+    "learning_style": "mixed",
+    "user_level": "beginner"
+  },
+  "youtube_videos": [
+    {
+      "title": "you need to learn Python RIGHT NOW!! // EP 1",
+      "channel": "NetworkChuck",
+      "url": "https://www.youtube.com/watch?v=mRMmlo_Uqcs",
+      "quality_score": 100,
+      "views": 2893308,
+      "engagement_ratio": 0.03946451604875803
+    },
+    {
+      "title": "Do THIS instead of watching endless tutorials - how I’d learn Python FAST…",
+      "channel": "Tech With Tim",
+      "url": "https://www.youtube.com/watch?v=mB0EBW-vDSQ",
+      "quality_score": 100,
+      "views": 606767,
+      "engagement_ratio": 0.04098113443875491
+    },
+    {
+      "title": "How I Would Learn Python FAST (if I could start over)",
+      "channel": "Sajjaad Khader",
+      "url": "https://www.youtube.com/watch?v=mC4nyib2sfg",
+      "quality_score": 100,
+      "views": 460311,
+      "engagement_ratio": 0.04949262563788395
+    }
+  ],
+  "articles": [
+    {
+      "title": "Official Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "source": "docs.python.org",
+      "type": "documentation",
+      "quality_score": 100,
+      "description": "The official Python tutorial - comprehensive guide for beginners"
+    },
+    {
+      "title": "Python for Beginners - freeCodeCamp",
+      "url": "https://www.freecodecamp.org/news/learn-python-for-beginners/",
+      "source": "freecodecamp.org",
+      "type": "article",
+      "quality_score": 80,
+      "description": "Complete guide to learning Python from scratch"
+    },
+    {
+      "title": "Real Python Tutorials",
+      "url": "https://realpython.com/",
+      "source": "realpython.com",
+      "type": "article",
+      "quality_score": 70,
+      "description": "In-depth Python tutorials and articles"
+    }
+  ],
+  "curriculum": {
+    "title": "Python Beginner Learning Path",
+    "total_estimated_hours": 15,
+    "milestones": [
+      {
+        "milestone_number": 1,
+        "title": "Python Basics",
+        "description": "Build strong foundations in Python programming",
+        "estimated_hours": 5,
+        "subtopics": [
+          {
+            "name": "Introduction to Python",
+            "estimated_hours": 1,
+            "key_concepts": [
+              "variables",
+              "data types",
+              "print statement"
+            ]
+          },
+          {
+            "name": "Basic Syntax",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "indentation",
+              "comments",
+              "operators"
+            ]
+          },
+          {
+            "name": "Control Structures",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "if statements",
+              "loops",
+              "functions"
+            ]
+          }
+        ]
+      },
+      {
+        "milestone_number": 2,
+        "title": "Data Structures",
+        "description": "Learn about data structures in Python",
+        "estimated_hours": 5,
+        "subtopics": [
+          {
+            "name": "Lists and Tuples",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "indexing",
+              "slicing",
+              "methods"
+            ]
+          },
+          {
+            "name": "Dictionaries",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "key-value pairs",
+              "methods"
+            ]
+          },
+          {
+            "name": "Sets",
+            "estimated_hours": 1,
+            "key_concepts": [
+              "unique elements",
+              "set operations"
+            ]
+          }
+        ]
+      },
+      {
+        "milestone_number": 3,
+        "title": "Functions and Modules",
+        "description": "Understand functions and modules in Python",
+        "estimated_hours": 5,
+        "subtopics": [
+          {
+            "name": "Functions",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "parameters",
+              "return statement",
+              "lambda functions"
+            ]
+          },
+          {
+            "name": "Modules",
+            "estimated_hours": 2,
+            "key_concepts": [
+              "importing modules",
+              "creating modules"
+            ]
+          },
+          {
+            "name": "Packages",
+            "estimated_hours": 1,
+            "key_concepts": [
+              "package structure",
+              "using packages"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "recommendation_strategy": "Balanced mix: videos + articles + practice",
+  "message": "Found 6 curated resources for learning Python with a 15-hour learning path"
+}

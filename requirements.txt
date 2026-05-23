@@ -1,0 +1,41 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Agent Framework
+langgraph==0.0.20
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-community==0.0.12
+
+# LLM & Embeddings
+litellm==1.17.9
+sentence-transformers==2.3.1
+openai==1.10.0
+
+# Vector Database
+qdrant-client==1.7.3
+
+# Cache & Database
+redis==5.0.1
+psycopg2-binary==2.9.9
+
+# External APIs
+google-api-python-client==2.115.0
+youtube-transcript-api==0.6.2
+
+# Web Scraping & Parsing
+beautifulsoup4==4.12.2
+lxml==5.1.0
+
+# Utilities
+httpx==0.26.0
+requests==2.31.0
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.12.1
